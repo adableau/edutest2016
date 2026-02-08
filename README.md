@@ -15,6 +15,18 @@
 4. 为 5 个 NPC 创建像素角色 Sprite，绑定 `NpcStudent` 脚本与 `NpcProfile` 资源。
 5. 在场景里放置 `GameManager` 与 `GameClock`，即可运行。
 
+## 运行步骤（Unity 编辑器内）
+
+1. 在 Unity 中打开你的 2D 项目并进入教室场景。
+2. 创建空物体 `GameManager`，挂载 `GameManager` 脚本。
+3. 创建空物体 `GameClock`，挂载 `GameClock` 脚本，并在 `GameManager` 中引用它。
+4. 为每个 NPC：
+   - 添加 `Rigidbody2D`（Body Type 设为 Dynamic），并添加 `NpcStudent` 脚本。
+   - 在 Project 里创建 `NpcProfile` 资源并填写姓名/性格/对白。
+   - 在 NPC 的 `NpcStudent` 中配置 `NpcProfile` 和 `NpcSchedule`。
+   - 给 `NpcSchedule` 设置座位/课间路径与时间段。
+5. 点击 Play，即可看到 NPC 根据时间移动与对话。
+
 ## 设计目标
 
 - 课堂内 NPC 有固定座位与日程
